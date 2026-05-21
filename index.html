@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Pre-Wedding | [Rifki] & [Sasi]</title>
+    <style>
+        /* CSS Dasar */
+        body {
+            font-family: 'Georgia', serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fdfbf7;
+            color: #4a4a4a;
+            text-align: center;
+        }
+        
+        h1, h2, h3 {
+            font-weight: normal;
+        }
+
+        /* Hero Section */
+        .hero {
+            /* Ganti URL di bawah dengan link foto pre-wed kalian */
+           background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('images/foto-prewed.jpeg') no-repeat center center/cover;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin: 10px 0;
+            letter-spacing: 2px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            font-style: italic;
+        }
+
+        /* Detail Section */
+        .details {
+            padding: 60px 20px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .details h2 {
+            font-size: 2rem;
+            color: #8c7355;
+            margin-bottom: 20px;
+        }
+
+        .details p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+
+        /* Tombol RSVP */
+        .btn-rsvp {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 30px;
+            background-color: #8c7355;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-size: 1.1rem;
+            transition: background 0.3s;
+        }
+
+        .btn-rsvp:hover {
+            background-color: #6b573f;
+        }
+
+        /* Footer */
+        footer {
+            padding: 20px;
+            background-color: #efece5;
+            font-size: 0.9rem;
+        }
+
+        /* Responsif untuk HP */
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 2.5rem; }
+            .details { padding: 40px 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    
+
+    <!-- Bagian Utama / Cover -->
+    <section class="hero">
+        <p>Save the Date</p>
+        <h1>Rifki & Sasi</h1>
+        <p>Dengan Rahmat Allah yang Maha Kuasa InsyaAllah kami akan melangsungkan pernikahan pada:</p>
+    </section>
+
+<audio s>
+  <source src="lagu.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+  function bukaUndangan() {
+    // a. Play lagunya
+    var lagu = document.getElementById("lagu-latar");
+    lagu.play();
+
+    // b. Scroll mulus ke bagian isi undangan
+    document.getElementById("isi-undangan").scrollIntoView({ 
+      behavior: 'smooth' 
+    });
+  }
+</script>
+
+    <!-- Bagian Waktu & Lokasi -->
+    <section class="details">
+        <h2>Waktu & Tempat</h2>
+        <p><strong>Minggu, 10 Oktober 2026</strong></p>
+        <p>Pukul 10.00 WIB - Selesai</p>
+        <br>
+        <p><strong>Harmony Banquet Hall / Bogor</strong></p>
+        <p>Yasmin Centre, Jl. KH. R. Abdullah Bin Nuh, RT.06/RW.02, Curugmekar, Kec. Bogor Bar., Kota Bogor, Jawa Bara</p>
+        
+        <!-- Link bisa diarahkan ke WhatsApp atau Google Form -->
+        <a href="https://forms.gle/LoSATPFnm9a5DfXU6" class="btn-rsvp" target="_blank">Konfirmasi Kehadiran</a>
+    </section>
+
+    
+
+    <!-- Footer -->
+    <footer>
+        <p>Dibuat dengan ❤️ oleh Rifki & Sasi</p>
+    </footer>
+
+</body>
+</html>
